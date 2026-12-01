@@ -167,14 +167,14 @@ footer a:hover{color:#fff}
 <!-- PLANS -->
 <section data-view="plans" hidden>
   <div class="band"><div class="wrap">
-    <div class="sec-head"><div><h2>Plans and pricing</h2><p style="margin-top:10px">Every plan is fully managed. Prices exclude VAT. <span class="ph">All prices and plan names are placeholders</span></p></div>
+    <div class="sec-head"><div><h2>Plans and pricing</h2><p style="margin-top:10px">Every plan is fully managed. Prices exclude VAT. <span class="ph">Plan names are placeholders</span></p></div>
       <div class="toggle" role="group" aria-label="Billing period"><button type="button" id="bm" aria-pressed="true">Monthly</button><button type="button" id="by" aria-pressed="false">Yearly (2 months free)</button></div></div>
     <div class="plans" id="plansGrid"></div>
   </div></div>
   <div class="band mid"><div class="wrap">
     <h2 style="margin-bottom:22px">Compare plans</h2>
     <div class="scroll"><table id="cmp"></table></div>
-    <p class="note" style="margin-top:14px">Limits are placeholders until pricing is confirmed.</p>
+    <p class="note" style="margin-top:14px">Prices exclude VAT. Storage includes your files, databases and email.</p>
   </div></div>
 </section>
 
@@ -266,10 +266,10 @@ footer a:hover{color:#fff}
 {
 const P=[
  {n:"Starter",m:3.99,d:"One small site or portfolio.",f:["1 website","10 GB NVMe storage","5 email accounts","Daily backups","Free SSL","Free migration"]},
- {n:"Business",m:7.99,d:"For growing businesses and shops.",pop:1,f:["5 websites","50 GB NVMe storage","25 email accounts","Daily backups, 30-day history","Staging site","Priority support"]},
- {n:"Pro",m:14.99,d:"Agencies and busy sites.",f:["Unlimited websites","150 GB NVMe storage","Unlimited email","Hourly backups","Staging and Git deploys","Phone support"]}
+ {n:"Business",m:8.99,d:"For growing businesses and shops.",pop:1,f:["5 websites","30 GB NVMe storage","25 email accounts","Daily backups, 30-day history","Staging site","Priority support"]},
+ {n:"Pro",m:17.99,d:"Agencies and busy sites.",f:["Unlimited websites","50 GB NVMe storage","Unlimited email","Hourly backups","Staging and Git deploys","Phone support"]}
 ];
-const C=[["Websites","1","5","Unlimited"],["NVMe storage","10 GB","50 GB","150 GB"],["Email accounts","5","25","Unlimited"],["Backups","Daily","Daily","Hourly"],["Staging site","No","Yes","Yes"],["Free migration","Yes","Yes","Yes"],["Phone support","No","No","Yes"]];
+const C=[["Websites","1","5","Unlimited"],["NVMe storage","10 GB","30 GB","50 GB"],["Email accounts","5","25","Unlimited"],["Backups","Daily","Daily","Hourly"],["Staging site","No","Yes","Yes"],["Free migration","Yes","Yes","Yes"],["Phone support","No","No","Yes"]];
 const F=[
  ["Updates done for you","We patch the server, PHP and WordPress core so you don’t wake up to a hacked site.","M8 22a14 14 0 1 0 4-10M8 8v6h6"],
  ["Daily backups","Off-server copies every day, restored in one click or by asking us.","M10 14h24v8H10zM10 26h24v8H10z"],
