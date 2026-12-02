@@ -20,6 +20,7 @@
 - [How to Move a WordPress Site to a New Host](https://muzzhost.uk/guide-move-wordpress-site-to-new-host.html): A step-by-step guide to moving a WordPress website to a new hosting company without downtime: backups, files, database, DNS, email and testing.
 - [Shared Hosting vs VPS: Which Does Your Business Need?](https://muzzhost.uk/guide-shared-hosting-vs-vps.html): Shared hosting vs VPS compared for UK businesses: performance, security, cost and effort, plus why managed VPS hosting suits busy business owners.
 - [How to Choose Web Hosting for a Small Business](https://muzzhost.uk/guide-choose-hosting-small-business.html): Choosing web hosting for a UK small business? Ask these 10 questions about renewal prices, backups, server location, support, security and migration.
+- [What Does a 99.9% Uptime Guarantee Mean?](https://muzzhost.uk/guide-website-uptime-guarantee.html): Uptime guarantees explained for UK small businesses: how much downtime 99.9% allows, what usually causes outages, what an SLA covers and what to ask a host.
 
 ## Plans
 

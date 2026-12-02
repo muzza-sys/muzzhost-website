@@ -34,3 +34,16 @@ if(bm&&by){
  bm.addEventListener("click",()=>set(false));by.addEventListener("click",()=>set(true));
 }
 }
+{
+const box=document.getElementById("cookie"),K="mh_consent";
+const get=()=>{try{return localStorage.getItem(K)}catch(e){return null}};
+const choose=v=>{try{localStorage.setItem(K,v)}catch(e){}
+ if(typeof gtag==="function")gtag("consent","update",{analytics_storage:v==="granted"?"granted":"denied"});
+ box.hidden=true};
+if(box){
+ if(!get())box.hidden=false;
+ document.getElementById("cookieYes").addEventListener("click",()=>choose("granted"));
+ document.getElementById("cookieNo").addEventListener("click",()=>choose("denied"));
+ const cs=document.getElementById("cookieSettings");if(cs)cs.addEventListener("click",()=>{box.hidden=false;document.getElementById("cookieYes").focus()});
+}
+}
