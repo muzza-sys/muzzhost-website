@@ -1,22 +1,22 @@
 # MuzzHost
 
-> Managed shared web hosting from the UK. Plans from £3.99 a month ex VAT (£4.79 inc VAT) that renew at the same price, with daily off-server backups kept 30 days and free migration.
+> Managed web hosting on private UK servers: every customer gets their own VPS. Plans from £15.99 a month ex VAT (£19.19 inc VAT) that renew at the same price, with daily off-server backups kept 30 days and free migration.
 
 ## Pages
 
-- [Managed Web Hosting UK from £3.99, No Renewal Hikes](https://muzzhost.uk/): Managed UK web hosting from £3.99 a month with no renewal price rises. Updates, security and daily off-server backups kept 30 days, all done for you.
-- [Cheap Managed Hosting Plans UK: Prices Inc & Ex VAT](https://muzzhost.uk/plans.html): Compare MuzzHost managed hosting plans from £3.99 a month (£4.79 inc VAT). Same price on renewal, free migration and daily backups on every plan.
+- [Managed VPS Hosting UK from £15.99, No Renewal Hikes](https://muzzhost.uk/): Managed web hosting on your own private UK server from £15.99 a month. Updates, security and daily off-server backups done for you. No renewal rises.
+- [Managed VPS Hosting Plans UK: Prices Inc & Ex VAT](https://muzzhost.uk/plans.html): Compare MuzzHost managed VPS plans from £15.99 a month (£19.19 inc VAT). Your own server, same price on renewal, free migration and daily backups.
 - [Managed Hosting Features: Backups, Security, UK Servers](https://muzzhost.uk/features.html): Everything included with MuzzHost managed hosting: updates done for you, daily off-server backups kept 30 days, firewall, free SSL and fast UK servers.
-- [About MuzzHost: Independent UK Web Host](https://muzzhost.uk/about.html): MuzzHost is an independent UK web host: plans from £3.99 a month that never rise at renewal, UK servers, daily backups and support from real people.
+- [About MuzzHost: Independent UK Web Host](https://muzzhost.uk/about.html): MuzzHost is an independent UK web host: a private server for every customer, prices that never rise at renewal, daily backups and support from real people.
 - [Contact MuzzHost: UK Managed Hosting Support](https://muzzhost.uk/contact.html): Questions about MuzzHost managed hosting or a free website migration? Email hello@muzzhost.uk and we reply within one working day, Monday to Friday.
-- [Managed WordPress Hosting UK from £3.99](https://muzzhost.uk/wordpress-hosting.html): Managed WordPress hosting on UK servers from £3.99 a month (£4.79 inc VAT). Core updates, daily off-server backups and free migration. No renewal rises.
+- [Managed WordPress Hosting UK on Your Own VPS](https://muzzhost.uk/wordpress-hosting.html): Managed WordPress hosting on your own private UK server from £15.99 a month (£19.19 inc VAT). Core updates, daily backups and free migration.
 - [Free Website Migration to UK Hosting](https://muzzhost.uk/free-website-migration.html): Move your website, database and email to MuzzHost for free. We copy and test your site on a preview link, then switch over with no downtime.
-- [Business Web Hosting UK, Fully Managed](https://muzzhost.uk/business-hosting.html): Managed business web hosting on UK servers from £3.99 a month. Daily off-server backups, email on your domain, staging sites and no renewal price rises.
+- [Business Web Hosting UK, Fully Managed](https://muzzhost.uk/business-hosting.html): Managed business web hosting on a private UK server from £15.99 a month. Daily off-server backups, email on your domain, staging and no renewal rises.
 
 ## Plans
 
-- Starter: £3.99/month ex VAT (£4.79 inc VAT); 1 website, 10 GB NVMe storage, 5 email accounts, Daily backups, 30-day history, Free SSL certificates, Free migration, Email support
-- Business: £8.99/month ex VAT (£10.79 inc VAT); 5 websites, 30 GB NVMe storage, 25 email accounts, Daily backups, 30-day history, Staging site, Free migration, Priority support
-- Pro: £17.99/month ex VAT (£21.59 inc VAT); Unlimited websites, 50 GB NVMe storage, Unlimited email accounts, Daily backups, 30-day history, Staging and Git deploys, Free migration, Priority support
+- Starter: £15.99/month ex VAT (£19.19 inc VAT); Private VPS: 1 vCPU, 2 GB RAM, 20 GB NVMe disk, 1 website, 5 email accounts, Daily backups, 30-day history, Free SSL certificates, Free migration, Email support
+- Business: £29.99/month ex VAT (£35.99 inc VAT); Private VPS: 2 vCPU, 4 GB RAM, 40 GB NVMe disk, 5 websites, 25 email accounts, Daily backups, 30-day history, Staging site, Free migration, Priority support
+- Pro: £57.99/month ex VAT (£69.59 inc VAT); Private VPS: 4 vCPU, 8 GB RAM, 80 GB NVMe disk, Unlimited websites, Unlimited email accounts, Daily backups, 30-day history, Staging and Git deploys, Free migration, Priority support
 
 Contact: hello@muzzhost.uk
