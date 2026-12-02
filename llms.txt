@@ -6,12 +6,20 @@
 
 - [Managed VPS Hosting UK from £15.99, No Renewal Hikes](https://muzzhost.uk/): Managed web hosting on your own private UK server from £15.99 a month. Updates, security and daily off-server backups done for you. No renewal rises.
 - [Managed VPS Hosting Plans UK: Prices Inc & Ex VAT](https://muzzhost.uk/plans.html): Compare MuzzHost managed VPS plans from £15.99 a month (£19.19 inc VAT). Your own server, same price on renewal, free migration and daily backups.
-- [Managed Hosting Features: Backups, Security, UK Servers](https://muzzhost.uk/features.html): Everything included with MuzzHost managed hosting: updates done for you, daily off-server backups kept 30 days, firewall, free SSL and fast UK servers.
+- [Hosting Features: Backups, Security, UK Servers](https://muzzhost.uk/features.html): Everything included with MuzzHost managed hosting: updates done for you, daily off-server backups kept 30 days, firewall, free SSL and fast UK servers.
 - [About MuzzHost: Independent UK Web Host](https://muzzhost.uk/about.html): MuzzHost is an independent UK web host: a private server for every customer, prices that never rise at renewal, daily backups and support from real people.
 - [Contact MuzzHost: UK Managed Hosting Support](https://muzzhost.uk/contact.html): Questions about MuzzHost managed hosting or a free website migration? Email hello@muzzhost.uk and we reply within one working day, Monday to Friday.
 - [Managed WordPress Hosting UK on Your Own VPS](https://muzzhost.uk/wordpress-hosting.html): Managed WordPress hosting on your own private UK server from £15.99 a month (£19.19 inc VAT). Core updates, daily backups and free migration.
 - [Free Website Migration to UK Hosting](https://muzzhost.uk/free-website-migration.html): Move your website, database and email to MuzzHost for free. We copy and test your site on a preview link, then switch over with no downtime.
 - [Business Web Hosting UK, Fully Managed](https://muzzhost.uk/business-hosting.html): Managed business web hosting on a private UK server from £15.99 a month. Daily off-server backups, email on your domain, staging and no renewal rises.
+- [Managed Hosting for Web Design Agencies UK](https://muzzhost.uk/agency-hosting.html): Managed UK hosting for web agencies and freelancers: unlimited client sites on Pro, private VPS, SSH, Git, staging and free migration. No renewal rises.
+- [Shared Hosting vs VPS vs Managed VPS Compared](https://muzzhost.uk/compare-hosting.html): Compare shared hosting, unmanaged VPS and managed VPS on cost, speed, security and effort, and find the right hosting for your UK business.
+- [Web Hosting Guides for UK Small Businesses](https://muzzhost.uk/guides.html): Plain-English web hosting guides for UK small businesses and agencies: costs, managed hosting, VPS vs shared, migrating WordPress and choosing a host.
+- [What Is Managed Hosting? A Plain-English Guide](https://muzzhost.uk/guide-what-is-managed-hosting.html): Managed hosting explained simply: what the host does for you, what it costs, how it differs from shared hosting and when your business needs it.
+- [How Much Does Website Hosting Cost in the UK? (2026)](https://muzzhost.uk/guide-website-hosting-cost-uk.html): UK website hosting prices explained: budget shared hosting, managed WordPress and managed VPS, renewal price rises, VAT, domains and hidden extras.
+- [How to Move a WordPress Site to a New Host](https://muzzhost.uk/guide-move-wordpress-site-to-new-host.html): A step-by-step guide to moving a WordPress website to a new hosting company without downtime: backups, files, database, DNS, email and testing.
+- [Shared Hosting vs VPS: Which Does Your Business Need?](https://muzzhost.uk/guide-shared-hosting-vs-vps.html): Shared hosting vs VPS compared for UK businesses: performance, security, cost and effort, plus why managed VPS hosting suits busy business owners.
+- [How to Choose Web Hosting for a Small Business](https://muzzhost.uk/guide-choose-hosting-small-business.html): Choosing web hosting for a UK small business? Ask these 10 questions about renewal prices, backups, server location, support, security and migration.
 
 ## Plans
 
