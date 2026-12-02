@@ -3,343 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>MuzzHost</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="MuzzHost: managed shared hosting from the UK.">
+<title>MuzzHost: Managed UK web hosting, looked after for you</title>
+<meta name="description" content="Managed shared web hosting from the UK. Updates, daily backups, security and email handled for you. Plans from £3.99 a month with free migration.">
+<link rel="canonical" href="https://muzzhost.uk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MuzzHost">
+<meta property="og:title" content="MuzzHost: Managed UK web hosting, looked after for you">
+<meta property="og:description" content="Managed shared web hosting from the UK. Updates, daily backups, security and email handled for you. Plans from £3.99 a month with free migration.">
+<meta property="og:url" content="https://muzzhost.uk/">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#111111">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111'/%3E%3Cg transform='translate(6 6) scale(.81)'%3E%3Crect x='4' y='6' width='56' height='14' rx='4' fill='%23fff'/%3E%3Crect x='4' y='25' width='56' height='14' rx='4' fill='%23fff'/%3E%3Crect x='4' y='44' width='56' height='14' rx='4' fill='%23ff7a1a'/%3E%3Ccircle cx='50' cy='13' r='3' fill='%23ff7a1a'/%3E%3Ccircle cx='50' cy='32' r='3' fill='%23ff7a1a'/%3E%3Ccircle cx='50' cy='51' r='3' fill='%23111'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-/* VOICE occasion-leaning work: a small UK hosting company's marketing site, confident and plain
-   IDEA a lit server rack in a UK data hall; each plan is a unit in the rack
-   PICTURE a large drawn rack with status lights and labelled sites, beside the headline
-   COLOUR near-black #111111 ground, white, orange #ff7a1a, amber #ffc23d accent
-   TYPE Inter Tight 700 + Inter
-   LAYOUT laptop: headline left, rack right on green; phone: headline, rack, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#141414,#f3f1ef);--mute:light-dark(#5c5752,#ababab);--green:#111111;--green2:light-dark(#2a2a2a,#2a2a2a);--lime:#ff7a1a;--coral:#ffc23d;--line:light-dark(#e8e3de,#2c2c2c);--card:light-dark(#fbf6f1,#1a1a1a)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
-h1{font-size:clamp(36px,5vw,58px)}
-h2{font-size:clamp(28px,3.4vw,40px)}
-h3{font-size:20px}
-p{margin:0}
-a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.ph{display:inline-block;font:600 12px/1 Inter,sans-serif;background:#fff3c4;color:#5a4500;border-radius:4px;padding:4px 6px;vertical-align:middle;white-space:nowrap}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--green);color:#fff;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--green);z-index:6}
-.nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;min-height:64px;max-width:1240px;margin:0 auto}
-.logo{display:flex;align-items:center;gap:10px;font:700 21px "Inter Tight",sans-serif;text-decoration:none;letter-spacing:-.02em}
-.logo b{color:var(--lime)}
-.links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
-.links a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px;color:#d4d4d4}
-.links a:hover{background:#ffffff14;color:#fff}
-.links a[aria-current]{color:#fff;background:#ffffff1f}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit}
-.btn.lime{background:var(--lime);color:var(--green)}
-.btn.lime:hover{background:#fff}
-.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff66}
-.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px #fff}
-.btn.dark{background:var(--green);color:#fff}
-.btn.dark:hover{background:var(--green2)}
-.btn:focus-visible,.links a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
-.hero{background:var(--green);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:#cfcfcf;max-width:34em;margin-top:18px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.ticks{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;padding:0;list-style:none;color:var(--lime);font-size:15px}
-.ticks li::before{content:"✓ ";font-weight:700}
-.fig{position:relative;min-height:420px}
-.fig svg{position:absolute;inset:0;width:100%;height:100%}
-.strip{background:var(--lime);color:var(--green)}
-.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:20px 32px}
-.strip b{display:block;font:700 26px "Inter Tight",sans-serif;letter-spacing:-.02em}
-.strip span{font-size:15px}
-.sec-head{display:flex;justify-content:space-between;align-items:end;gap:16px 40px;flex-wrap:wrap;margin-bottom:32px}
-.sec-head p{color:var(--mute);max-width:36em}
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.plan{border:1.5px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:16px;background:var(--bg)}
-.plan.pop{border-color:var(--green);box-shadow:0 0 0 1.5px var(--green)}
-:root[data-theme=dark] .plan.pop{border-color:var(--lime);box-shadow:0 0 0 1.5px var(--lime)}
-.plan .tag{align-self:flex-start;font-size:13px;font-weight:600;background:var(--coral);color:#1a1200;padding:4px 9px;border-radius:999px}
-.price{font:700 44px/1 "Inter Tight",sans-serif;letter-spacing:-.03em;white-space:nowrap}
-.price small{font:500 15px Inter,sans-serif;color:var(--mute);letter-spacing:0}
-.plan ul{list-style:none;padding:0;margin:0;display:grid;gap:9px;font-size:15px}
-.plan li{padding-left:24px;position:relative}
-.plan li::before{content:"";position:absolute;left:2px;top:.45em;width:12px;height:7px;border-left:2.5px solid #e8650a;border-bottom:2.5px solid #e8650a;transform:rotate(-45deg)}
-:root[data-theme=dark] .plan li::before{border-color:var(--lime)}
-.plan .btn{margin-top:auto}
-.toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:10px;padding:3px}
-.toggle button{font:600 15px Inter,sans-serif;border:0;background:none;color:var(--ink);padding:9px 14px;border-radius:7px;cursor:pointer;min-height:40px}
-.toggle button[aria-pressed=true]{background:var(--green);color:#fff}
-.scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}
-th{font-weight:600}
-td:not(:first-child),th:not(:first-child){text-align:center;white-space:nowrap}
-.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px}
-.feat{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}
-.feat svg{width:44px;height:44px}
-.feat p{color:var(--mute);font-size:15px;margin-top:6px}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
-.prose p+p{margin-top:14px}
-.prose p{max-width:36em}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:18px}
-.steps li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px}
-.steps i{font-style:normal;width:32px;height:32px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px}
-.steps p{color:var(--mute);font-size:15px}
-form{display:grid;gap:16px}
-label{font-weight:600;font-size:15px;display:grid;gap:6px}
-input,select,textarea{font:16px Inter,sans-serif;padding:12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--green2);border-color:transparent}
-.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-.note{font-size:14px;color:var(--mute)}
-.ok{background:var(--lime);color:var(--green);padding:14px 16px;border-radius:10px;font-weight:500}
-.closer{background:var(--green);color:#fff}
-.closer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-footer{background:light-dark(#161616,#000000);color:#b8b8b8;font-size:15px}
-footer .wrap{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:28px}
-footer h3{color:#fff;font-size:16px;margin-bottom:10px}
-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
-footer a{text-decoration:none}
-footer a:hover{color:#fff}
-.fine{border-top:1px solid #ffffff1a;margin-top:28px;padding-top:18px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-.mid{background:var(--card)}
-@media(max-width:900px){.plans,.feats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.plans .plan:last-child{grid-column:1/-1}footer .wrap{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.hero .wrap,.split{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}.links a{padding:8px 9px;font-size:14px}}
-@media(max-width:600px){.plans,.feats,.row2{grid-template-columns:minmax(0,1fr)}.plans .plan:last-child{grid-column:auto}.nav{padding-block:8px;gap:6px}.links{margin-left:0;width:100%}table{font-size:13px}th,td{padding:8px 5px}footer .wrap{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){.blink{animation:none!important}}
-@keyframes bl{0%,100%{opacity:1}50%{opacity:.25}}
-.blink{animation:bl 2.4s ease-in-out infinite}
-</style>
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "MuzzHost", "url": "https://muzzhost.uk/", "email": "hello@muzzhost.uk", "description": "Managed shared web hosting from the UK.", "areaServed": "GB"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "MuzzHost", "url": "https://muzzhost.uk/"}</script>
 </head>
 <body>
-
+<a href="#main" style="position:absolute;left:-9999px" onfocus="this.style.left='8px'" onblur="this.style.left='-9999px'">Skip to content</a>
+<div class="soon">MuzzHost is launching soon. <a href="contact.html">Register your interest</a> and we’ll tell you when plans open.</div>
 <header>
   <nav class="nav" aria-label="Main">
-    <a class="logo" href="#home" aria-label="MuzzHost home"><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="6" width="56" height="14" rx="4" fill="#fff"/><rect x="4" y="25" width="56" height="14" rx="4" fill="#fff"/><rect x="4" y="44" width="56" height="14" rx="4" fill="#ff7a1a"/><circle cx="50" cy="13" r="3" fill="#ff7a1a"/><circle cx="50" cy="32" r="3" fill="#ff7a1a"/><circle cx="50" cy="51" r="3" fill="#111"/></svg><span>muzz<b>host</b></span></a>
-    <div class="links">
-      <a href="#home">Home</a><a href="#plans">Plans</a><a href="#features">Features</a><a href="#about">About</a><a href="#contact">Contact</a>
-    </div>
+    <a class="logo" href="index.html" aria-label="MuzzHost home"><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="6" width="56" height="14" rx="4" fill="#fff"/><rect x="4" y="25" width="56" height="14" rx="4" fill="#fff"/><rect x="4" y="44" width="56" height="14" rx="4" fill="#ff7a1a"/><circle cx="50" cy="13" r="3" fill="#ff7a1a"/><circle cx="50" cy="32" r="3" fill="#ff7a1a"/><circle cx="50" cy="51" r="3" fill="#111"/></svg><span>muzz<b>host</b></span></a>
+    <div class="links"><a href="index.html" aria-current="page">Home</a><a href="plans.html">Plans</a><a href="features.html">Features</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
   </nav>
 </header>
-
-<main>
-<!-- HOME -->
-<section data-view="home">
-  <div class="hero band">
-    <div class="wrap">
-      <div>
-        <h1>Managed UK hosting, looked after by real people.</h1>
-        <p class="lead">MuzzHost runs your website on fast UK servers and handles the updates, backups, security and email for you. You run your business. We keep the lights on.</p>
-        <div class="cta"><a class="btn lime" href="#plans">See plans</a><a class="btn ghost" href="#contact">Talk to us</a></div>
-        <ul class="ticks"><li>Free migration</li><li>Daily backups</li><li>Free SSL</li><li>UK support</li></ul>
-      </div>
-      <div class="fig" id="rack" role="img" aria-label="Illustration of a server rack with green status lights"></div>
+<main id="main">
+<section>
+  <div class="hero band"><div class="wrap">
+    <div>
+      <h1>Managed web hosting in the UK, looked after by real people.</h1>
+      <p class="lead">MuzzHost runs your website on fast UK servers and takes care of the updates, backups, security and email for you. You run your business. We keep your site online.</p>
+      <div class="cta"><a class="btn lime" href="plans.html">See plans</a><a class="btn ghost" href="contact.html">Talk to us</a></div>
+      <ul class="ticks"><li>Free migration</li><li>Daily backups</li><li>Free SSL</li><li>UK support</li></ul>
     </div>
-  </div>
-  <div class="strip band" style="padding-block:28px">
-    <div class="wrap">
-      <div><b>UK data centre</b><span>Your data stays in the UK <span class="ph">Location TBC</span></span></div>
-      <div><b>99.9% uptime</b><span>Target, backed by an SLA <span class="ph">Placeholder</span></span></div>
-      <div><b>Fully managed</b><span>Updates, patches and monitoring done for you</span></div>
-      <div><b>Free move</b><span>We migrate your existing site for you</span></div>
-    </div>
-  </div>
+    <div class="fig" id="rack" role="img" aria-label="Illustration of a server rack with status lights"></div>
+  </div></div>
+  <div class="strip band" style="padding-block:28px"><div class="wrap">
+    <div><b>UK servers</b><span>Your site and backups stay in the UK</span></div>
+    <div><b>Fully managed</b><span>Updates, patches and monitoring done for you</span></div>
+    <div><b>Daily backups</b><span>Off-server copies kept for 30 days</span></div>
+    <div><b>Free migration</b><span>We move your existing site for you</span></div>
+  </div></div>
   <div class="band"><div class="wrap">
-    <div class="sec-head"><h2>Hosting that takes the work off your plate</h2><p>Shared hosting is usually cheap because you do everything yourself. Ours is managed, so the boring, risky jobs are ours.</p></div>
-    <div class="feats" id="featsHome"></div>
+    <div class="sec-head"><h2>Shared hosting, without the DIY</h2><p>Cheap hosting is cheap because you do everything yourself. MuzzHost is managed, so the risky, time-consuming jobs are ours.</p></div>
+    <div class="feats"><div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#ff7a1a"/><path d="M8 22a14 14 0 1 0 4-10M8 8v6h6" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Updates done for you</h3><p>We keep the server, PHP and WordPress core patched, so your site isn’t left running old, vulnerable software.</p></div></div><div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#ff7a1a"/><path d="M10 14h24v8H10zM10 26h24v8H10z" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Daily backups</h3><p>Off-server copies every day, kept for 30 days. Ask us and we restore your site, a single file or a database.</p></div></div><div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#ff7a1a"/><path d="M22 6l14 5v9c0 9-6 15-14 18C14 35 8 29 8 20v-9z" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Security built in</h3><p>A web application firewall, malware scanning and free SSL certificates on every site.</p></div></div></div>
+    <p style="margin-top:28px"><a href="features.html" style="font-weight:600">See everything that’s included →</a></p>
   </div></div>
   <div class="band mid"><div class="wrap split">
-    <div><h2>Moving from another host?</h2><p class="note" style="font-size:16px;margin-top:14px;max-width:32em">Tell us where your site lives today. We copy it across, test it on a preview address, and switch over when you are happy, with no downtime.</p><a class="btn dark" href="#contact" style="margin-top:22px">Start a free migration</a></div>
+    <div><h2>Moving from another host?</h2><p class="note" style="font-size:16px;margin-top:14px;max-width:32em">Tell us where your site lives today. We copy it across, test it on a preview address, and switch over when you’re happy, with no downtime.</p><a class="btn dark" href="contact.html" style="margin-top:22px">Ask about a free migration</a></div>
     <ol class="steps">
-      <li><i>1</i><div><h3>Tell us about your site</h3><p>Send your current host and domain. WordPress, static and PHP sites all welcome.</p></div></li>
+      <li><i>1</i><div><h3>Tell us about your site</h3><p>Send us your current host and domain. WordPress, PHP and static sites are all welcome.</p></div></li>
       <li><i>2</i><div><h3>We copy and test it</h3><p>Files, databases and email are moved to MuzzHost and checked on a preview link.</p></div></li>
       <li><i>3</i><div><h3>Switch when ready</h3><p>We update your DNS with you, or guide you through it. Your old site stays up until the new one is live.</p></div></li>
     </ol>
   </div></div>
-</section>
-
-<!-- PLANS -->
-<section data-view="plans" hidden>
   <div class="band"><div class="wrap">
-    <div class="sec-head"><div><h2>Plans and pricing</h2><p style="margin-top:10px">Every plan is fully managed. Prices exclude VAT. <span class="ph">Plan names are placeholders</span></p></div>
-      <div class="toggle" role="group" aria-label="Billing period"><button type="button" id="bm" aria-pressed="true">Monthly</button><button type="button" id="by" aria-pressed="false">Yearly (2 months free)</button></div></div>
-    <div class="plans" id="plansGrid"></div>
-  </div></div>
-  <div class="band mid"><div class="wrap">
-    <h2 style="margin-bottom:22px">Compare plans</h2>
-    <div class="scroll"><table id="cmp"></table></div>
-    <p class="note" style="margin-top:14px">Prices exclude VAT. Storage includes your files, databases and email.</p>
+    <div class="sec-head"><h2>Plans from £3.99 a month</h2><p>Every plan is fully managed, with daily backups, free SSL and free migration.</p></div>
+    <div class="plans"><div class="plan"><div><h3>Starter</h3><p class="note" style="margin-top:4px">One website, a blog or a portfolio.</p></div><div class="price" data-m="£3.99" data-y="£39.90">£3.99<small> /month</small></div><ul><li>1 website</li><li>10 GB NVMe storage</li><li>5 email accounts</li><li>Daily backups, 30-day history</li><li>Free SSL certificates</li><li>Free migration</li><li>Email support</li></ul><a class="btn lime" href="contact.html" style="box-shadow:inset 0 0 0 1.5px #111">Register interest in Starter</a></div><div class="plan pop"><span class="tag">Most popular</span><div><h3>Business</h3><p class="note" style="margin-top:4px">For small businesses and online shops.</p></div><div class="price" data-m="£8.99" data-y="£89.90">£8.99<small> /month</small></div><ul><li>5 websites</li><li>30 GB NVMe storage</li><li>25 email accounts</li><li>Daily backups, 30-day history</li><li>Staging site</li><li>Free migration</li><li>Priority support</li></ul><a class="btn dark" href="contact.html">Register interest in Business</a></div><div class="plan"><div><h3>Pro</h3><p class="note" style="margin-top:4px">For agencies and busier sites.</p></div><div class="price" data-m="£17.99" data-y="£179.90">£17.99<small> /month</small></div><ul><li>Unlimited websites</li><li>50 GB NVMe storage</li><li>Unlimited email accounts</li><li>Daily backups, 30-day history</li><li>Staging and Git deploys</li><li>Free migration</li><li>Priority support</li></ul><a class="btn lime" href="contact.html" style="box-shadow:inset 0 0 0 1.5px #111">Register interest in Pro</a></div></div>
   </div></div>
 </section>
-
-<!-- FEATURES -->
-<section data-view="features" hidden>
-  <div class="hero band"><div class="wrap" style="grid-template-columns:minmax(0,1fr)">
-    <h1 style="max-width:16em">What “managed” means at MuzzHost</h1>
-    <p class="lead">Every plan includes the jobs most hosts leave to you.</p>
-  </div></div>
-  <div class="band"><div class="wrap"><div class="feats" id="featsAll"></div></div></div>
-  <div class="band mid"><div class="wrap split">
-    <div><h2>The technical bits</h2><p class="note" style="font-size:16px;margin-top:14px;max-width:32em">For developers and the curious. Exact stack to be confirmed. <span class="ph">Placeholder</span></p></div>
-    <div class="panel"><ul style="margin:0;padding-left:20px;display:grid;gap:8px">
-      <li>LiteSpeed or Nginx web server with HTTP/3</li>
-      <li>PHP 8.2 to 8.4, switchable per site</li>
-      <li>MariaDB databases and phpMyAdmin</li>
-      <li>SSH and SFTP access, Git deploys</li>
-      <li>Free Let’s Encrypt SSL, renewed automatically</li>
-      <li>Off-server daily backups kept for 30 days</li>
-      <li>Malware scanning and a web application firewall</li>
-    </ul></div>
-  </div></div>
-</section>
-
-<!-- ABOUT -->
-<section data-view="about" hidden>
-  <div class="band"><div class="wrap split">
-    <div class="prose">
-      <h2 style="margin-bottom:20px">A small UK host that answers the phone</h2>
-      <p>MuzzHost started with a simple idea: small businesses should not have to become server admins to have a fast, safe website.</p>
-      <p>We look after a limited number of sites per server, keep everything patched, and answer support requests ourselves. No offshore call centre, no upsell scripts.</p>
-      <p class="note">This page is draft copy. Founding story, team and company details to be written with Liam. <span class="ph">Placeholder</span></p>
-    </div>
-    <div class="panel">
-      <h3 style="margin-bottom:14px">What we promise</h3>
-      <ol class="steps">
-        <li><i>1</i><div><h3>Plain pricing</h3><p>The renewal price is the price. No teaser rates.</p></div></li>
-        <li><i>2</i><div><h3>Your data in the UK</h3><p>Servers and backups hosted in the UK.</p></div></li>
-        <li><i>3</i><div><h3>Humans on support</h3><p>Real replies from people who can fix things.</p></div></li>
-        <li><i>4</i><div><h3>No lock-in</h3><p>Leave any time and take a full backup with you.</p></div></li>
-      </ol>
-    </div>
-  </div></div>
-</section>
-
-<!-- CONTACT -->
-<section data-view="contact" hidden>
-  <div class="band"><div class="wrap split">
-    <div>
-      <h2>Get in touch</h2>
-      <p class="note" style="font-size:16px;margin:14px 0 26px;max-width:30em">Questions about plans, a migration, or a custom setup? Send a message and we reply within one working day.</p>
-      <div class="panel" style="display:grid;gap:14px">
-        <div><b>Email</b><br>hello@muzzhost.uk <span class="ph">Placeholder</span></div>
-        <div><b>Phone</b><br>020 7946 0123 <span class="ph">Sample number</span></div>
-        <div><b>Hours</b><br>Monday to Friday, 9am to 5:30pm UK time</div>
-        <div><b>Company</b><br>MuzzHost Ltd, registered in England and Wales <span class="ph">Details TBC</span></div>
-      </div>
-    </div>
-    <form id="cf" class="panel" novalidate>
-      <div class="row2">
-        <label for="cname">Name<input id="cname" name="name" required autocomplete="name"></label>
-        <label for="cemail">Email<input id="cemail" name="email" type="email" required autocomplete="email"></label>
-      </div>
-      <label for="ctopic">What is it about?<select id="ctopic" name="topic"><option>Choosing a plan</option><option>Free migration</option><option>Existing account</option><option>Something else</option></select></label>
-      <label for="cdomain">Your domain (optional)<input id="cdomain" name="domain" placeholder="example.co.uk"></label>
-      <label for="cmsg">Message<textarea id="cmsg" name="message" rows="5" required></textarea></label>
-      <button class="btn dark" type="submit">Send message</button>
-      <p class="note" id="cout">Preview only: this form is not connected yet, so nothing is sent.</p>
-    </form>
-  </div></div>
-</section>
-
 <div class="closer band" style="padding-block:40px"><div class="wrap">
-  <h2 style="font-size:clamp(24px,3vw,32px)">Ready for hosting you don’t have to think about?</h2>
-  <div class="cta" style="margin:0"><a class="btn lime" href="#plans">Choose a plan</a><a class="btn ghost" href="#contact">Ask a question</a></div>
+  <h2 style="font-size:clamp(24px,3vw,32px)">Hosting you don’t have to think about.</h2>
+  <div class="cta" style="margin:0"><a class="btn lime" href="contact.html">Register interest</a><a class="btn ghost" href="plans.html">See plans</a></div>
 </div></div>
 </main>
-
 <footer class="band" style="padding-block:44px 28px"><div class="wrap">
-  <div><a class="logo" href="#home" style="color:#fff" aria-label="MuzzHost home"><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="6" width="56" height="14" rx="4" fill="#fff"/><rect x="4" y="25" width="56" height="14" rx="4" fill="#fff"/><rect x="4" y="44" width="56" height="14" rx="4" fill="#ff7a1a"/><circle cx="50" cy="13" r="3" fill="#ff7a1a"/><circle cx="50" cy="32" r="3" fill="#ff7a1a"/><circle cx="50" cy="51" r="3" fill="#111"/></svg><span>muzz<b>host</b></span></a><p style="margin-top:10px;max-width:22em">Managed shared hosting from the UK.</p></div>
-  <div><h3>Hosting</h3><ul><li><a href="#plans">Plans</a></li><li><a href="#features">Features</a></li><li><a href="#contact">Free migration</a></li></ul></div>
-  <div><h3>Company</h3><ul><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></div>
-  <div><h3>Contact</h3><ul><li>hello@muzzhost.uk</li><li>020 7946 0123</li></ul></div>
+  <div><a class="logo" href="index.html" style="color:#fff" aria-label="MuzzHost home"><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="6" width="56" height="14" rx="4" fill="#fff"/><rect x="4" y="25" width="56" height="14" rx="4" fill="#fff"/><rect x="4" y="44" width="56" height="14" rx="4" fill="#ff7a1a"/><circle cx="50" cy="13" r="3" fill="#ff7a1a"/><circle cx="50" cy="32" r="3" fill="#ff7a1a"/><circle cx="50" cy="51" r="3" fill="#111"/></svg><span>muzz<b>host</b></span></a><p style="margin-top:10px;max-width:22em">Managed shared web hosting from the UK.</p></div>
+  <div><h3>Hosting</h3><ul><li><a href="plans.html">Plans and pricing</a></li><li><a href="features.html">Features</a></li><li><a href="contact.html">Free migration</a></li></ul></div>
+  <div><h3>Company</h3><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+  <div><h3>Contact</h3><ul><li><a href="mailto:hello@muzzhost.uk">hello@muzzhost.uk</a></li></ul></div>
 </div>
-<div class="wrap fine"><span>© 2026 MuzzHost. muzzhost.uk</span><span>Terms · Privacy · Acceptable use (to be written)</span></div>
+<div class="wrap fine"><span>© 2026 MuzzHost · muzzhost.uk</span><span>Prices exclude VAT</span></div>
 </footer>
-
-<script>
-{
-const P=[
- {n:"Starter",m:3.99,d:"One small site or portfolio.",f:["1 website","10 GB NVMe storage","5 email accounts","Daily backups","Free SSL","Free migration"]},
- {n:"Business",m:8.99,d:"For growing businesses and shops.",pop:1,f:["5 websites","30 GB NVMe storage","25 email accounts","Daily backups, 30-day history","Staging site","Priority support"]},
- {n:"Pro",m:17.99,d:"Agencies and busy sites.",f:["Unlimited websites","50 GB NVMe storage","Unlimited email","Hourly backups","Staging and Git deploys","Phone support"]}
-];
-const C=[["Websites","1","5","Unlimited"],["NVMe storage","10 GB","30 GB","50 GB"],["Email accounts","5","25","Unlimited"],["Backups","Daily","Daily","Hourly"],["Staging site","No","Yes","Yes"],["Free migration","Yes","Yes","Yes"],["Phone support","No","No","Yes"]];
-const F=[
- ["Updates done for you","We patch the server, PHP and WordPress core so you don’t wake up to a hacked site.","M8 22a14 14 0 1 0 4-10M8 8v6h6"],
- ["Daily backups","Off-server copies every day, restored in one click or by asking us.","M10 14h24v8H10zM10 26h24v8H10z"],
- ["Security built in","Firewall, malware scanning and free SSL on every site.","M22 6l14 5v9c0 9-6 15-14 18C14 35 8 29 8 20v-9z"],
- ["Fast UK servers","NVMe storage and caching, close to your UK visitors.","M24 6L10 26h12l-2 14 14-20H22z"],
- ["Email included","Professional email on your own domain, with spam filtering.","M7 12h30v20H7zM7 12l15 12 15-12"],
- ["Real support","Talk to the people who run the servers, by email or phone.","M10 22a12 12 0 0 1 24 0v6M8 24h5v9H8zM31 24h5v9h-5z"]
-];
-let yearly=false;
-const money=v=>"£"+v.toFixed(2);
-function plans(){
- document.getElementById("plansGrid").innerHTML=P.map(p=>{
-  const price=yearly?money(p.m*10):money(p.m);
-  return `<div class="plan${p.pop?" pop":""}">${p.pop?'<span class="tag">Most popular</span>':""}<div><h3>${p.n}</h3><p class="note" style="margin-top:4px">${p.d}</p></div><div class="price">${price}<small> /${yearly?"year":"month"}</small></div><ul>${p.f.map(x=>`<li>${x}</li>`).join("")}</ul><a class="btn ${p.pop?"dark":"lime"}" href="#contact" ${p.pop?"":'style="box-shadow:inset 0 0 0 1.5px #111111"'}>Choose ${p.n}</a></div>`}).join("");
- document.getElementById("bm").setAttribute("aria-pressed",!yearly);
- document.getElementById("by").setAttribute("aria-pressed",yearly);
-}
-document.getElementById("bm").onclick=()=>{yearly=false;plans()};
-document.getElementById("by").onclick=()=>{yearly=true;plans()};
-plans();
-document.getElementById("cmp").innerHTML=`<thead><tr><th></th>${P.map(p=>`<th>${p.n}</th>`).join("")}</tr></thead><tbody>${C.map(r=>`<tr>${r.map((c,i)=>`<td${i?"":' style="font-weight:500"'}>${c}</td>`).join("")}</tr>`).join("")}</tbody>`;
-const feat=f=>`<div class="feat"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#ff7a1a"/><path d="${f[2]}" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>${f[0]}</h3><p>${f[1]}</p></div></div>`;
-document.getElementById("featsHome").innerHTML=F.slice(0,3).map(feat).join("");
-document.getElementById("featsAll").innerHTML=F.map(feat).join("");
-
-const rack=document.getElementById("rack");
-const sites=["bakery.co.uk","studio-north.uk","plumbing-leeds.uk","shop.muzz.test","cafe-on-hill.uk","portfolio.dev"];
-function drawRack(){
- const W=rack.clientWidth,H=rack.clientHeight;
- const rw=Math.min(W*.78,380),rx=(W-rw)/2,ry=14,rh=H-40;
- const units=Math.max(5,Math.min(8,Math.floor((rh-36)/52)));
- const uh=(rh-36)/units;
- let s=`<svg viewBox="0 0 ${W} ${H}"><defs><linearGradient id="rk" x1="0" x2="1"><stop offset="0" stop-color="#1e1e1e"/><stop offset="1" stop-color="#0c0c0c"/></linearGradient><linearGradient id="un" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e2e2e"/><stop offset="1" stop-color="#222222"/></linearGradient></defs>`;
- s+=`<ellipse cx="${W/2}" cy="${ry+rh+10}" rx="${rw*.62}" ry="10" fill="#00000040"/>`;
- s+=`<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="14" fill="url(#rk)" stroke="#3d3d3d" stroke-width="1.5"/>`;
- s+=`<rect x="${rx+10}" y="${ry+10}" width="${rw-20}" height="10" rx="3" fill="#ff7a1a" opacity=".12"/>`;
- for(let i=0;i<units;i++){
-  const y=ry+26+i*uh,ux=rx+16,uw=rw-32,h=uh-8;
-  s+=`<rect x="${ux}" y="${y}" width="${uw}" height="${h}" rx="6" fill="url(#un)" stroke="#3d3d3d" stroke-width="1"/>`;
-  s+=`<rect x="${ux}" y="${y}" width="${uw}" height="2" rx="1" fill="#ff7a1a" opacity=".18"/>`;
-  for(let k=0;k<6;k++)s+=`<rect x="${ux+uw*.5+k*9}" y="${y+h/2-7}" width="5" height="14" rx="1.5" fill="#0c0c0c"/>`;
-  const warn=i===2;
-  s+=`<circle class="blink" style="animation-delay:${(i*.37)%2}s" cx="${ux+18}" cy="${y+h/2}" r="5" fill="${warn?"#ffc23d":"#7dff9a"}"/>`;
-  s+=`<circle cx="${ux+34}" cy="${y+h/2}" r="3.2" fill="#ff7a1a" opacity=".5"/>`;
-  if(uw>230)s+=`<text x="${ux+48}" y="${y+h/2+5}" fill="#ff7a1a" font-family="Inter,sans-serif" font-size="14" font-weight="500">${warn?"patching…":sites[i%sites.length]}</text>`;
-  s+=`<rect x="${ux+uw-22}" y="${y+h/2-9}" width="8" height="18" rx="2" fill="#ff7a1a" opacity=".25"/>`;
- }
- s+=`</svg>`;rack.innerHTML=s;
-}
-const ro=new ResizeObserver(drawRack);ro.observe(rack);
-
-const views=[...document.querySelectorAll("[data-view]")];
-function route(){
- let v=(location.hash||"#home").slice(1);
- if(!views.some(x=>x.dataset.view===v))v="home";
- views.forEach(x=>x.hidden=x.dataset.view!==v);
- document.querySelectorAll(".links a").forEach(a=>a.toggleAttribute("aria-current",a.getAttribute("href")==="#"+v));
- window.scrollTo(0,0);
- if(v==="home")drawRack();
-}
-addEventListener("hashchange",route);route();
-
-document.getElementById("cf").addEventListener("submit",e=>{
- e.preventDefault();
- const f=e.target,out=document.getElementById("cout");
- if(!f.checkValidity()){out.className="note";out.textContent="Please fill in your name, a valid email and a message.";return}
- out.className="ok";out.textContent="Thanks "+f.name.value.trim()+". This is a preview, so nothing was sent, but this is where the confirmation will appear.";
-});
-}
-</script>
+<script src="site.js" defer></script>
 </body>
 </html>

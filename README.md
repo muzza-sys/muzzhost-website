@@ -2,4 +2,4 @@
 
 Source for [muzzhost.uk](https://muzzhost.uk), managed shared hosting from the UK.
 
-The site is a single static page: `index.html`. Open it in a browser to preview.
+Static multi-page site (index, plans, features, about, contact, 404) sharing `styles.css` and `site.js`. Served by GitHub Pages at muzzhost.uk (see `CNAME`). Open any .html file in a browser to preview.
