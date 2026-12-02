@@ -28,7 +28,8 @@ const bm=document.getElementById("bm"),by=document.getElementById("by");
 if(bm&&by){
  const set=y=>{
   bm.setAttribute("aria-pressed",String(!y));by.setAttribute("aria-pressed",String(y));
-  document.querySelectorAll("#plansGrid .price").forEach(p=>{p.firstChild.textContent=y?p.dataset.y:p.dataset.m;p.querySelector("small").textContent=y?" /year":" /month"});
+  document.querySelectorAll("#plansGrid .price").forEach(p=>{p.firstChild.textContent=y?p.dataset.y:p.dataset.m;p.querySelector("small").textContent=y?" /year ex VAT":" /month ex VAT"});
+  document.querySelectorAll("#plansGrid .incvat").forEach(n=>{n.textContent=y?n.dataset.y:n.dataset.m});
  };
  bm.addEventListener("click",()=>set(false));by.addEventListener("click",()=>set(true));
 }
