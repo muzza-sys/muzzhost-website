@@ -134,3 +134,7 @@ footer a:hover{color:#fff}
 .cookie-btns{display:flex;flex-wrap:wrap;gap:10px}
 .cookie .btn{min-height:42px;font-size:15px}
 .linkbtn{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+.shot{margin:0}
+.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 18px 50px -20px rgba(0,0,0,.45);background:#111}
+.shot figcaption{font-size:14px;color:var(--mute);margin-top:12px}
+.split .shot{align-self:center}
