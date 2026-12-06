@@ -21,6 +21,10 @@
 - [Shared Hosting vs VPS: Which Does Your Business Need?](https://muzzhost.uk/guide-shared-hosting-vs-vps.html): Shared hosting vs VPS compared for UK businesses: performance, security, cost and effort, plus why managed VPS hosting suits busy business owners.
 - [How to Choose Web Hosting for a Small Business](https://muzzhost.uk/guide-choose-hosting-small-business.html): Choosing web hosting for a UK small business? Ask these 10 questions about renewal prices, backups, server location, support, security and migration.
 - [What Does a 99.9% Uptime Guarantee Mean?](https://muzzhost.uk/guide-website-uptime-guarantee.html): Uptime guarantees explained for UK small businesses: how much downtime 99.9% allows, what usually causes outages, what an SLA covers and what to ask a host.
+- [How Much to Charge Clients for Website Hosting (UK)](https://muzzhost.uk/guide-how-much-to-charge-clients-for-hosting.html): A UK pricing guide for web designers, freelancers and agencies: what clients typically pay, how to work out your real cost per site, what to bundle, and how to set a fair monthly or yearly price.
+- [Business Email vs Web Hosting: Do You Need Both? (UK)](https://muzzhost.uk/guide-business-email-vs-web-hosting.html): A plain-English UK guide to business email on your own domain: email from your web host vs Microsoft 365 or Google Workspace, real costs, deliverability, and how to keep email working when you change host.
+- [Why Is My Website Slow? How to Tell If It’s Your Hosting](https://muzzhost.uk/guide-why-is-my-website-slow.html): A plain-English UK guide to diagnosing a slow website: free tools to test with, how to tell server problems from site problems, quick fixes for WordPress, and when it’s time to change host.
+- [How Much CPU and RAM Does My Website Need? UK Guide](https://muzzhost.uk/guide-how-much-cpu-ram-does-my-website-need.html): A plain-English guide to sizing hosting for a small business or agency: what vCPU, RAM and disk actually do, rough sizes for brochure sites, WordPress, WooCommerce and agencies, and signs you’ve outgrown your plan.
 
 ## Plans
 
